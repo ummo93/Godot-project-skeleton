@@ -1,0 +1,7 @@
+.godot/
+build/
+
+# Addons are reproducibly installed from gdenv.toml.
+addons/gecs/
+addons/gut/
+addons/godot_mcp_toolkit/

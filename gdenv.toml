@@ -1,0 +1,17 @@
+[godot]
+version = "4.7.2-stable"
+pre_import = true
+
+[addon.gecs]
+git = "https://github.com/csprance/gecs.git"
+rev = "release-v8.0.0"
+
+[addon.gut]
+git = "https://github.com/bitwes/Gut.git"
+rev = "v9.7.1"
+subdir = "addons/gut"
+
+[addon.godot_mcp_toolkit]
+git = "https://github.com/NPGameDev/godot-mcp-toolkit.git"
+rev = "v1.1.2"
+subdir = "addons/godot_mcp_toolkit"
